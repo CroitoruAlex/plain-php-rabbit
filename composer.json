@@ -1,0 +1,13 @@
+{
+    "name": "alexandrucroitoru/php-rabbit",
+    "description": "simple image resizer",
+    "authors": [
+        {
+            "name": "Alexandru Croitoru",
+            "email": "croitorualex92@gmail.com"
+        }
+    ],
+    "require": {
+        "php-amqplib/php-amqplib": "^3.7"
+    }
+}
